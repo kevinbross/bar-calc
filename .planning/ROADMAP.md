@@ -28,10 +28,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. `fl oz` and `oz wt` are distinct unit entries — no silent wrong conversions possible
   3. Normalization converts 3 tsp to 1 tbsp, 16 tbsp to 1 cup, 1000 ml to 1 L automatically
   4. All common volume units (oz, ml, tsp, tbsp, cup, cl, dash) round-trip correctly through the converter
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 01-01: Unit system constants and decimal-safe scaler (DATA-01, DATA-02, DATA-03)
+- [ ] 01-01-PLAN.md — Project scaffolding, unit type system, and decimal-safe scaler
+- [ ] 01-02-PLAN.md — Unit converter with convert() wrapper and normalizer with step-up logic
 
 ---
 
@@ -89,7 +90,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/1 | Not started | - |
+| 1. Foundation | 0/2 | Not started | - |
 | 2. Core UI | 0/2 | Not started | - |
 | 3. Ingredient Library | 0/1 | Not started | - |
 | 4. Enhancements | 0/1 | Not started | - |
