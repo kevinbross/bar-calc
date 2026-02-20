@@ -58,24 +58,24 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INGR-01 | — | Pending |
-| INGR-02 | — | Pending |
-| INGR-03 | — | Pending |
-| INGR-04 | — | Pending |
-| INGR-05 | — | Pending |
-| SCALE-01 | — | Pending |
-| SCALE-02 | — | Pending |
-| UNIT-01 | — | Pending |
-| UNIT-02 | — | Pending |
-| DATA-01 | — | Pending |
-| DATA-02 | — | Pending |
-| DATA-03 | — | Pending |
+| INGR-01 | Phase 2 | Pending |
+| INGR-02 | Phase 3 | Pending |
+| INGR-03 | Phase 2 | Pending |
+| INGR-04 | Phase 4 | Pending |
+| INGR-05 | Phase 3 | Pending |
+| SCALE-01 | Phase 2 | Pending |
+| SCALE-02 | Phase 4 | Pending |
+| UNIT-01 | Phase 2 | Pending |
+| UNIT-02 | Phase 2 | Pending |
+| DATA-01 | Phase 1 | Pending |
+| DATA-02 | Phase 1 | Pending |
+| DATA-03 | Phase 1 | Pending |
 
 **Coverage:**
 - v1 requirements: 12 total
-- Mapped to phases: 0
-- Unmapped: 12
+- Mapped to phases: 12
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-02-20*
-*Last updated: 2026-02-20 after initial definition*
+*Last updated: 2026-02-20 — traceability filled after roadmap creation*
