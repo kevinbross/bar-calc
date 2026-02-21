@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "mike-program",
+    "slug": "mike-program",
+    "version": "1.0.0",
+    "scheme": "mike-program",
+    "platforms": ["ios", "android"],
+    "web": { "bundler": "metro" },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
