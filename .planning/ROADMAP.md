@@ -45,11 +45,11 @@ Plans:
   2. User sets a "number of drinks" multiplier and all rows update instantly
   3. Scaled amounts show in practical units (2 tbsp, not 0.125 cups)
   4. Both metric and imperial values display side by side for every ingredient — no toggle needed
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 02-01: Expo project scaffold and NativeWind setup
-- [ ] 02-02: Ingredient row, scaling control, and result display components
+- [ ] 02-01-PLAN.md — Expo SDK 55 scaffold with NativeWind v4 config on existing project
+- [ ] 02-02-PLAN.md — Ingredient row, scale control, result display, and math engine wiring
 
 ---
 
@@ -86,11 +86,11 @@ Plans:
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 2/2 | ✓ Complete | 2026-02-20 |
+| 1. Foundation | 2/2 | Complete | 2026-02-20 |
 | 2. Core UI | 0/2 | Not started | - |
 | 3. Ingredient Library | 0/1 | Not started | - |
 | 4. Enhancements | 0/1 | Not started | - |
