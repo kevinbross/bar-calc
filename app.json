@@ -4,7 +4,7 @@
     "slug": "mike-program",
     "version": "1.0.0",
     "scheme": "mike-program",
-    "platforms": ["ios", "android"],
+    "platforms": ["ios", "android", "web"],
     "web": { "bundler": "metro" },
     "plugins": [
       "expo-router"
