@@ -12,7 +12,7 @@ A cross-platform mobile calculator built in 4 phases: math core first (where the
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Math engine, unit system, and decimal-safe arithmetic — all pure functions
+- [x] **Phase 1: Foundation** - Math engine, unit system, and decimal-safe arithmetic — all pure functions
 - [ ] **Phase 2: Core UI** - Working single-screen app: ingredient rows, scale control, dual-unit output
 - [ ] **Phase 3: Ingredient Library** - Built-in ingredient data across all beverage categories with picker
 - [ ] **Phase 4: Enhancements** - Custom ingredients and people-mode scaling
@@ -31,8 +31,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans:** 2 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Project scaffolding, unit type system, and decimal-safe scaler
-- [ ] 01-02-PLAN.md — Unit converter with convert() wrapper and normalizer with step-up logic
+- [x] 01-01-PLAN.md — Project scaffolding, unit type system, and decimal-safe scaler
+- [x] 01-02-PLAN.md — Unit converter with convert() wrapper and normalizer with step-up logic
 
 ---
 
@@ -90,7 +90,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/2 | Not started | - |
+| 1. Foundation | 2/2 | ✓ Complete | 2026-02-20 |
 | 2. Core UI | 0/2 | Not started | - |
 | 3. Ingredient Library | 0/1 | Not started | - |
 | 4. Enhancements | 0/1 | Not started | - |

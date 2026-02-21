@@ -27,9 +27,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Input / Data
 
-- [ ] **DATA-01**: Support common volume units as input (oz, ml, tsp, tbsp, cup, cl, dash)
-- [ ] **DATA-02**: All math uses decimal-safe arithmetic (no floating point errors)
-- [ ] **DATA-03**: Fluid ounces and weight ounces are distinct unit entries
+- [x] **DATA-01**: Support common volume units as input (oz, ml, tsp, tbsp, cup, cl, dash)
+- [x] **DATA-02**: All math uses decimal-safe arithmetic (no floating point errors)
+- [x] **DATA-03**: Fluid ounces and weight ounces are distinct unit entries
 
 ## v2 Requirements
 
@@ -67,9 +67,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SCALE-02 | Phase 4 | Pending |
 | UNIT-01 | Phase 2 | Pending |
 | UNIT-02 | Phase 2 | Pending |
-| DATA-01 | Phase 1 | Pending |
-| DATA-02 | Phase 1 | Pending |
-| DATA-03 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
+| DATA-02 | Phase 1 | Complete |
+| DATA-03 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 12 total
